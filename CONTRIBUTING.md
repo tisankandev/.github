@@ -26,9 +26,15 @@ Then run the project's checks before you change anything, so you know they were
 green when you started:
 
 ```bash
-npm run check        # Node: format, lint, test
-dart analyze --fatal-infos && dart test    # Dart
+npm run check                 # Node
+dart run tool/check.dart      # Dart, where the repo has one
 ```
+
+One command, one exit code. That matters more than it sounds: reading four
+separate outputs is where mistakes happen, and a formatted line can be
+misread. `dart test` prints a stack-trace hint on some passing runs, and
+`dart analyze` prints an issue count that says nothing about severity. A single
+exit code cannot be misread.
 
 ## The house style
 
