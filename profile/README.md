@@ -40,6 +40,7 @@ Every package is MIT licensed, documented, and used in something real before it 
 
 | Package | What it does | Version | Downloads | Install |
 | --- | --- | --- | --- | --- |
+| [**capdrift**](https://github.com/Tisankan-dev/capdrift) | Shows what a Dart package can do, what changed between versions, and whether that change violates your policy. Never executes the code it reads, and a test proves it | [![pub](https://img.shields.io/pub/v/capdrift?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/capdrift) | [![points](https://img.shields.io/pub/points/capdrift?style=flat-square&color=0175C2&label=pub%20points)](https://pub.dev/packages/capdrift/score) | `dart install capdrift` |
 | [**deo_emerges**](https://github.com/Tisankan-dev/deo_emerges) | Flutter networking on Dio. Request deduplication, typed responses, uploads and downloads with progress. Two dependencies, all six platforms, WebAssembly ready | [![pub](https://img.shields.io/pub/v/deo_emerges?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/deo_emerges) | [![points](https://img.shields.io/pub/points/deo_emerges?style=flat-square&color=0175C2&label=pub%20points)](https://pub.dev/packages/deo_emerges/score) | `flutter pub add deo_emerges` |
 | [**file_compression_plus**](https://github.com/Tisankan-dev/file_compression_plus) | Image and PDF compression for Flutter, with quality and dimension control across platforms | [![pub](https://img.shields.io/pub/v/file_compression_plus?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/file_compression_plus) | [![points](https://img.shields.io/pub/points/file_compression_plus?style=flat-square&color=0175C2&label=pub%20points)](https://pub.dev/packages/file_compression_plus/score) | `flutter pub add file_compression_plus` |
 
@@ -67,6 +68,13 @@ Not a style guide. These are the positions we have actually been burned into hol
 **Validate once, at the edge.** The schema at the boundary is the contract. Re-checking the same condition three layers down is not defence in depth, it is three places to forget.
 
 **Measure before you believe it.** A rule that looks obviously right is the one most likely to be wrong. `vetdeps` shipped with two detection rules removed because measurement proved they flagged legitimate packages, and neither would have been caught by reasoning.
+
+**A documented guarantee is a test case.** `capdrift`'s security policy promised
+a 30 second analysis limit and streamed archive reads. Neither was implemented:
+the limit was declared and never read, and a 299 KB archive expanded to 300 MB
+before any check fired. An undocumented gap is a gap; a documented guarantee
+that nothing enforces is a gap someone builds on. Every promise in that file now
+has a test behind it.
 
 **Score is not vanity, it is a proxy.** `deo_emerges` sits at 160 out of 160 on
 pub.dev. Getting there meant deleting six dependencies, removing every `dart:io`
