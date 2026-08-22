@@ -26,22 +26,22 @@ Every package is MIT licensed, documented, and used in something real before it 
 
 ### npm
 
-| Package | What it does | Version | Install |
-| --- | --- | --- | --- |
-| [**vetdeps**](https://github.com/Tisankan-dev/vetdeps) | Tells you whether an npm package you are about to install is the one you think it is. Catches typosquats, AI-hallucinated names and known malware. Zero dependencies, zero telemetry | [![npm](https://img.shields.io/npm/v/vetdeps?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/vetdeps) | `npm i -D vetdeps` |
-| [**depshield**](https://github.com/Tisankan-dev/depshield) | Dependency analyzer. Finds unused packages and cuts bundle size using AST-based detection | [![npm](https://img.shields.io/npm/v/depshield?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/depshield) | `npm i -D depshield` |
-| [**async-queue-manager-tsk**](https://www.npmjs.com/package/async-queue-manager-tsk) | Async task queues with DAG dependencies and adaptive concurrency | [![npm](https://img.shields.io/npm/v/async-queue-manager-tsk?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/async-queue-manager-tsk) | `npm i async-queue-manager-tsk` |
-| [**express-auth-magic**](https://github.com/Tisankan-dev/express-auth-magic) | Express authentication middleware covering JWT, OAuth and sessions | [![npm](https://img.shields.io/npm/v/express-auth-magic?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/express-auth-magic) | `npm i express-auth-magic` |
-| [**openrouter-ai-sdks**](https://www.npmjs.com/package/openrouter-ai-sdks) | OpenRouter AI SDK for Node.js | [![npm](https://img.shields.io/npm/v/openrouter-ai-sdks?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/openrouter-ai-sdks) | `npm i openrouter-ai-sdks` |
-| [**s3-file-uploader**](https://github.com/Tisankan-dev/s3-file-uploader) | Small wrapper for uploading files to Amazon S3 | [![npm](https://img.shields.io/npm/v/s3-file-uploader?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/s3-file-uploader) | `npm i s3-file-uploader` |
-| [**social-share-links-generator**](https://github.com/Tisankan-dev/social-share-links-generator) | Share link generation for the major social platforms | [![npm](https://img.shields.io/npm/v/social-share-links-generator?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/social-share-links-generator) | `npm i social-share-links-generator` |
+| Package | What it does | Version | Downloads | Install |
+| --- | --- | --- | --- | --- |
+| [**vetdeps**](https://github.com/Tisankan-dev/vetdeps) | Tells you whether an npm package you are about to install is the one you think it is. Catches typosquats, AI-hallucinated names and known malware. Zero dependencies, zero telemetry | [![npm](https://img.shields.io/npm/v/vetdeps?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/vetdeps) | [![downloads](https://img.shields.io/npm/dm/vetdeps?style=flat-square&color=cb3837&label=%2Fmonth)](https://www.npmjs.com/package/vetdeps) | `npm i -D vetdeps` |
+| [**depshield**](https://github.com/Tisankan-dev/depshield) | Dependency analyzer. Finds unused packages and cuts bundle size using AST-based detection | [![npm](https://img.shields.io/npm/v/depshield?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/depshield) | [![downloads](https://img.shields.io/npm/dm/depshield?style=flat-square&color=cb3837&label=%2Fmonth)](https://www.npmjs.com/package/depshield) | `npm i -D depshield` |
+| [**async-queue-manager-tsk**](https://www.npmjs.com/package/async-queue-manager-tsk) | Async task queues with DAG dependencies and adaptive concurrency | [![npm](https://img.shields.io/npm/v/async-queue-manager-tsk?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/async-queue-manager-tsk) | [![downloads](https://img.shields.io/npm/dm/async-queue-manager-tsk?style=flat-square&color=cb3837&label=%2Fmonth)](https://www.npmjs.com/package/async-queue-manager-tsk) | `npm i async-queue-manager-tsk` |
+| [**express-auth-magic**](https://github.com/Tisankan-dev/express-auth-magic) | Express authentication middleware covering JWT, OAuth and sessions | [![npm](https://img.shields.io/npm/v/express-auth-magic?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/express-auth-magic) | [![downloads](https://img.shields.io/npm/dm/express-auth-magic?style=flat-square&color=cb3837&label=%2Fmonth)](https://www.npmjs.com/package/express-auth-magic) | `npm i express-auth-magic` |
+| [**openrouter-ai-sdks**](https://www.npmjs.com/package/openrouter-ai-sdks) | OpenRouter AI SDK for Node.js | [![npm](https://img.shields.io/npm/v/openrouter-ai-sdks?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/openrouter-ai-sdks) | [![downloads](https://img.shields.io/npm/dm/openrouter-ai-sdks?style=flat-square&color=cb3837&label=%2Fmonth)](https://www.npmjs.com/package/openrouter-ai-sdks) | `npm i openrouter-ai-sdks` |
+| [**s3-file-uploader**](https://github.com/Tisankan-dev/s3-file-uploader) | Small wrapper for uploading files to Amazon S3 | [![npm](https://img.shields.io/npm/v/s3-file-uploader?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/s3-file-uploader) | [![downloads](https://img.shields.io/npm/dm/s3-file-uploader?style=flat-square&color=cb3837&label=%2Fmonth)](https://www.npmjs.com/package/s3-file-uploader) | `npm i s3-file-uploader` |
+| [**social-share-links-generator**](https://github.com/Tisankan-dev/social-share-links-generator) | Share link generation for the major social platforms | [![npm](https://img.shields.io/npm/v/social-share-links-generator?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/social-share-links-generator) | [![downloads](https://img.shields.io/npm/dm/social-share-links-generator?style=flat-square&color=cb3837&label=%2Fmonth)](https://www.npmjs.com/package/social-share-links-generator) | `npm i social-share-links-generator` |
 
 ### pub.dev
 
-| Package | What it does | Version | Install |
-| --- | --- | --- | --- |
-| [**deo_emerges**](https://github.com/Tisankan-dev/deo_emerges) | Flutter networking on Dio. Request deduplication, typed responses, uploads and downloads with progress. Two dependencies, all six platforms, WebAssembly ready | [![pub](https://img.shields.io/pub/v/deo_emerges?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/deo_emerges) | `flutter pub add deo_emerges` |
-| [**file_compression_plus**](https://github.com/Tisankan-dev/file_compression_plus) | Image and PDF compression for Flutter, with quality and dimension control across platforms | [![pub](https://img.shields.io/pub/v/file_compression_plus?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/file_compression_plus) | `flutter pub add file_compression_plus` |
+| Package | What it does | Version | Downloads | Install |
+| --- | --- | --- | --- | --- |
+| [**deo_emerges**](https://github.com/Tisankan-dev/deo_emerges) | Flutter networking on Dio. Request deduplication, typed responses, uploads and downloads with progress. Two dependencies, all six platforms, WebAssembly ready | [![pub](https://img.shields.io/pub/v/deo_emerges?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/deo_emerges) | [![points](https://img.shields.io/pub/points/deo_emerges?style=flat-square&color=0175C2&label=pub%20points)](https://pub.dev/packages/deo_emerges/score) | `flutter pub add deo_emerges` |
+| [**file_compression_plus**](https://github.com/Tisankan-dev/file_compression_plus) | Image and PDF compression for Flutter, with quality and dimension control across platforms | [![pub](https://img.shields.io/pub/v/file_compression_plus?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/file_compression_plus) | [![points](https://img.shields.io/pub/points/file_compression_plus?style=flat-square&color=0175C2&label=pub%20points)](https://pub.dev/packages/file_compression_plus/score) | `flutter pub add file_compression_plus` |
 
 ---
 
@@ -82,12 +82,38 @@ installed it. The score went up because the package got smaller.
 
 ## Contributing
 
-Issues and pull requests are welcome on any repository here.
+**These projects are maintained by one person, which means your first pull
+request matters more here than it would on a large project.**
+
+### Start here
+
+[![good first issues](https://img.shields.io/github/issues-search?query=org%3ATisankan-dev%20is%3Aopen%20label%3A%22good%20first%20issue%22&style=for-the-badge&label=good%20first%20issues&color=7057ff&logo=github)](https://github.com/search?q=org%3ATisankan-dev+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+[![help wanted](https://img.shields.io/github/issues-search?query=org%3ATisankan-dev%20is%3Aopen%20label%3A%22help%20wanted%22&style=for-the-badge&label=help%20wanted&color=008672&logo=github)](https://github.com/search?q=org%3ATisankan-dev+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge&logo=github)](https://github.com/orgs/Tisankan-dev/repositories)
+
+Every issue labelled `good first issue` names the file, describes the problem,
+and states what "done" looks like. If one is unclear, say so on the issue. That
+is a documentation bug on our side, not a gap in your knowledge.
+
+### Things that are always welcome, no issue needed
+
+| Contribution | Why it helps |
+| --- | --- |
+| A reproduction on an open bug | Turns a week of guessing into an afternoon of fixing |
+| A failing test for a bug, even without the fix | The proof that a fix works |
+| A documentation fix, including a typo | If it confused you, it confused someone else |
+| Removing a dependency | Every dependency is code running with your privileges |
+| Telling us a rule falsely flagged your package | False positives are the worst failure a dev tool has |
+
+### The steps
 
 1. Read the repository's own `CONTRIBUTING.md` first, since requirements differ
-2. Branch as `feature/...`, `fix/...` or `chore/...`
-3. Make the verification gate pass before opening the PR
-4. Explain **why** in the description, not just what
+2. Open an issue first for anything non-trivial. A five-line fix does not need
+   one; a new feature or dependency does. Nobody enjoys closing a good pull
+   request because the feature was already decided against
+3. Branch as `feature/...`, `fix/...` or `chore/...`
+4. Make the verification gate pass before opening the PR
+5. Explain **why** in the description, not just what
 
 For anything touching security behaviour, bring evidence. A detection rule needs measurements showing both what it catches and, more importantly, what it does not falsely flag.
 

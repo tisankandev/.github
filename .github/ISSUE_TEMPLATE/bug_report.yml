@@ -1,0 +1,79 @@
+name: Bug report
+description: Something does not work the way the documentation says it does
+title: "[Bug] "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. A clear reproduction is the
+        single most useful thing you can give us, and it usually turns a week
+        of guessing into an afternoon of fixing.
+
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      description: The exact version. `npm ls <package>` or your pubspec.lock.
+      placeholder: "1.0.5"
+    validations:
+      required: true
+
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime version
+      description: Node version, or Dart and Flutter version.
+      placeholder: "Node 22.11.0, or Dart 3.6.0 / Flutter 3.27.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Linux
+        - Windows
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected to happen
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened
+      description: Paste the full error and stack trace if there is one.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce it
+      description: |
+        The smallest set of steps that shows the problem. A link to a repository
+        that reproduces it is ideal.
+      placeholder: |
+        1. Install version X
+        2. Run this code
+        3. See this error
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: Things you already tried, or anything that seems related.
+    validations:
+      required: false

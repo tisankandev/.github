@@ -1,0 +1,47 @@
+name: Feature request
+description: Suggest something the package should be able to do
+title: "[Feature] "
+labels: ["enhancement", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Good feature requests start with the problem rather than the solution.
+        If we understand what you are actually trying to do, we can sometimes
+        point you at something that already works.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve
+      description: Describe the situation, not the API you have in mind.
+      placeholder: |
+        I am trying to X, and right now I have to Y, which means Z goes wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like the package to do
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you have tried instead
+      description: Other packages, workarounds, or approaches that did not fit.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Would you like to build it
+      description: |
+        Entirely optional. Saying yes does not commit you to anything, it just
+        tells us whether to leave the issue open for you.
+      options:
+        - label: I would be interested in opening a pull request for this
+          required: false
