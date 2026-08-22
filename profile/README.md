@@ -27,6 +27,8 @@ This organization serves as the central hub for open-source packages, developer 
 ### npm Packages
 | Package | Description | Install |
 |---------|-------------|---------|
+| [**vetdeps**](https://www.npmjs.com/package/vetdeps) | Tells you whether a package you are about to install is the one you think it is. Catches typosquats, AI-hallucinated names and known malware. Zero dependencies, zero telemetry | `npm i -D vetdeps` |
+| [**depshield**](https://www.npmjs.com/package/depshield) | Smart dependency analyzer. Finds unused npm packages and reduces bundle size with AST-based detection | `npm i -D depshield` |
 | [**express-auth-magic**](https://www.npmjs.com/package/express-auth-magic) | Comprehensive middleware for Express.js authentication (JWT, OAuth, etc.) | `npm i express-auth-magic` |
 | [**s3-file-uploader**](https://www.npmjs.com/package/s3-file-uploader) | Lightweight Node.js package for easy file uploads to Amazon S3 | `npm i s3-file-uploader` |
 | [**social-share-links-generator**](https://www.npmjs.com/package/social-share-links-generator) | Generate share links for Twitter, Facebook, LinkedIn & more | `npm i social-share-links-generator` |
@@ -117,9 +119,9 @@ Every README should include:
 |----------|--------------|
 | 🌐 **Website** | [tisankan.dev](https://tisankan.dev) |
 | 💼 **LinkedIn** | [linkedin.com/in/tisankan](https://www.linkedin.com/in/tisankan) |
+| 🐙 **GitHub (Organization)** | [github.com/Tisankan-dev](https://github.com/Tisankan-dev) |
+| 🐙 **GitHub (Primary account)** | [github.com/rascal-sl](https://github.com/rascal-sl) |
 | 🐙 **GitHub (Personal)** | [github.com/Tisankan](https://github.com/Tisankan) |
-| 🐙 **GitHub (Dev)** | [github.com/Tisankan-dev](https://github.com/Tisankan-dev) |
-| 🐙 **GitHub (Org)** | [github.com/rascal-sl](https://github.com/rascal-sl) |
 | 🐦 **X (Twitter)** | [@JTisankan](https://x.com/JTisankan) |
 | 📘 **Facebook** | [Jthisankan](https://www.facebook.com/Jthisankan) |
 | 📸 **Instagram** | [@tisankan_rascal](https://www.instagram.com/tisankan_rascal) |
