@@ -40,6 +40,7 @@ Every package is MIT licensed, documented, and used in something real before it 
 
 | Package | What it does | Version | Install |
 | --- | --- | --- | --- |
+| [**deo_emerges**](https://github.com/Tisankan-dev/deo_emerges) | Flutter networking on Dio. Request deduplication, typed responses, uploads and downloads with progress. Two dependencies, all six platforms, WebAssembly ready | [![pub](https://img.shields.io/pub/v/deo_emerges?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/deo_emerges) | `flutter pub add deo_emerges` |
 | [**file_compression_plus**](https://github.com/Tisankan-dev/file_compression_plus) | Image and PDF compression for Flutter, with quality and dimension control across platforms | [![pub](https://img.shields.io/pub/v/file_compression_plus?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/file_compression_plus) | `flutter pub add file_compression_plus` |
 
 ---
@@ -66,6 +67,12 @@ Not a style guide. These are the positions we have actually been burned into hol
 **Validate once, at the edge.** The schema at the boundary is the contract. Re-checking the same condition three layers down is not defence in depth, it is three places to forget.
 
 **Measure before you believe it.** A rule that looks obviously right is the one most likely to be wrong. `vetdeps` shipped with two detection rules removed because measurement proved they flagged legitimate packages, and neither would have been caught by reasoning.
+
+**Score is not vanity, it is a proxy.** `deo_emerges` sits at 160 out of 160 on
+pub.dev. Getting there meant deleting six dependencies, removing every `dart:io`
+import so the package runs on web and WebAssembly, and deleting a state
+management integration that forced three rival libraries on everyone who
+installed it. The score went up because the package got smaller.
 
 **Dependencies are a liability.** Every one is code you did not write running with your privileges. `vetdeps` has zero, on purpose, and CI fails the build if anyone adds one.
 
