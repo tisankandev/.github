@@ -1,186 +1,110 @@
-## Hi there 👋
-# Tisankan-dev Organization
 <div align="center">
 
-**Building scalable, secure, and production-grade software — from Sri Lanka to the world.**
+# Tisankan.dev
 
-</div>
+### Open-source packages and developer tooling from Jaffna, Sri Lanka
 
-***
-## 👋 About
-**Tisankan** is the official GitHub organization of **Tisankan Jeyakumar** — CTO at [Yarl Ventures (PVT) Ltd.](https://yarlventures.com), a Jaffna-based technology company building products across healthcare, education, and commerce.
+**Maintained by [Tisankan Jeyakumar](https://github.com/rascal-sl), CTO at [Yarl Ventures (PVT) Ltd](https://yarlventures.com).**
 
-This organization serves as the central hub for open-source packages, developer tools, internal projects, and collaborative development. Every repo follows a commitment to clean code, production-grade architecture, thorough documentation, and real-world impact.
-### 🛠️ Core Tech Stack
-| Domain | Technologies |
-|--------|-------------|
-| **Backend** | Node.js, NestJS, Express.js, Python, Spring Boot, Laravel |
-| **Frontend** | React, Next.js, TypeScript |
-| **Mobile** | Flutter (iOS + Android) |
-| **Databases** | PostgreSQL, MongoDB, MySQL, Redis, Firebase |
-| **Cloud & DevOps** | AWS, Azure, Oracle Cloud, Docker, GitHub Actions CI/CD, Cloudflare |
-| **AI & Automation** | LLM integration, RAG, AI agents, workflow bots (WhatsApp/Web) |
-| **Marketing & SEO** | Technical SEO, Google/Meta Ads, GA4, CRO |
+Everything here started as something we needed in production and kept.
 
-***
-## 📦 Published Open-Source Packages
-### npm Packages
-| Package | Description | Install |
-|---------|-------------|---------|
-| [**vetdeps**](https://www.npmjs.com/package/vetdeps) | Tells you whether a package you are about to install is the one you think it is. Catches typosquats, AI-hallucinated names and known malware. Zero dependencies, zero telemetry | `npm i -D vetdeps` |
-| [**depshield**](https://www.npmjs.com/package/depshield) | Smart dependency analyzer. Finds unused npm packages and reduces bundle size with AST-based detection | `npm i -D depshield` |
-| [**express-auth-magic**](https://www.npmjs.com/package/express-auth-magic) | Comprehensive middleware for Express.js authentication (JWT, OAuth, etc.) | `npm i express-auth-magic` |
-| [**s3-file-uploader**](https://www.npmjs.com/package/s3-file-uploader) | Lightweight Node.js package for easy file uploads to Amazon S3 | `npm i s3-file-uploader` |
-| [**social-share-links-generator**](https://www.npmjs.com/package/social-share-links-generator) | Generate share links for Twitter, Facebook, LinkedIn & more | `npm i social-share-links-generator` |
-| [**openrouter-ai-sdks**](https://www.npmjs.com/package/openrouter-ai-sdks) | OpenRouter AI SDK for Node.js | `npm i openrouter-ai-sdks` |
-| [**async-queue-manager-tsk**](https://www.npmjs.com/package/async-queue-manager-tsk) | Async task queues with DAG-based dependencies & adaptive concurrency | `npm i async-queue-manager-tsk` |
-### pub.dev Packages (Flutter/Dart)
-| Package | Description | Install |
-|---------|-------------|---------|
-| [**file_compression_plus**](https://pub.dev/packages/file_compression_plus) | Efficient compression of images & PDFs — multi-platform support | `flutter pub add file_compression_plus` |
+<br/>
 
-***
-## 🏢 Products & Ventures
-Built and shipped under [Yarl Ventures](https://yarlventures.com):
-
-- **🏥 MediMan** — Telehealth platform connecting 100+ verified doctors with 1,200+ users across Sri Lanka. Book consultations, video/audio calls, e-prescriptions, and family health dashboards.[^4]
-- **📚 EDUS** — EdTech platform for online education, powering EDUS Online Institute and EDUS Lanka.
-- **💼 Yarl Ventures CRM** — Internal business management system for leads, customers, projects, and invoicing.
-
-***
-## 🚀 Getting Started
-### For Contributors
-1. **Fork** any repository you're interested in contributing to
-2. **Clone** your fork locally
-3. **Create a branch** for your feature or fix (`feature/add-auth`, `bugfix/fix-crash`)
-4. **Follow** the [Contribution Guidelines](./CONTRIBUTING.md)
-5. **Submit a pull request** with a clear description
-### For Users
-- Explore the [repositories](https://github.com/Tisankan-dev)
-- Check individual project documentation for setup and usage
-- Report issues or request features in the relevant repository
-
-***
-## 📚 Key Resources
-- **[Code of Conduct](./CODE_OF_CONDUCT.md)** — Community standards and expectations
-- **[Contributing Guidelines](./CONTRIBUTING.md)** — How to contribute to projects
-- **[Security Policy](./SECURITY.md)** — Reporting security vulnerabilities
-- **[Pull Request Template](./.github/pull_request_template.md)** — Standard PR format
-
-***
-## 🛠️ Development Standards
-### Code Quality
-- Write clear, maintainable code with meaningful variable and function names
-- Add comprehensive comments for complex logic
-- Include tests for new features and bug fixes — target **>80% coverage**
-- Keep commits atomic and write descriptive commit messages
-- Use linters, formatters, and code reviews before merging
-- Keep dependencies updated and minimal
-### Documentation
-Every README should include:
-
-- Project description and purpose
-- Installation instructions
-- Usage examples with code snippets
-- Contributing guidelines
-- License information
-### Workflow
-1. **Issues** — Track bugs, features, and discussions
-2. **Discussions** — Broader conversations and questions
-3. **Projects** — Organize work and track progress
-4. **Milestones** — Track release cycles
-### Code Review
-- All PRs require at least one approval
-- Address review feedback promptly
-- Keep discussions respectful and constructive
-
-***
-## 📂 Repository Categories
-| Category | Description |
-|----------|-------------|
-| **📦 Packages** | Reusable npm & pub.dev libraries (auth, S3, compression, AI SDKs) |
-| **🚀 Applications** | Full applications and services (MediMan, EDUS, CRM, bots) |
-| **🧪 Templates** | Starter projects and boilerplates |
-| **📖 Documentation** | Guides and learning resources |
-
-***
-## 💡 Best Practices
-- **Semantic versioning** for all releases
-- **Tag releases** with proper release notes
-- **Keep main/master deployable** and stable at all times
-- **Meaningful branch names**: `feature/add-auth`, `bugfix/fix-crash`, `chore/update-deps`
-- **Close stale issues** with explanation
-- **Acknowledge contributors** in CHANGELOG or README
-
-***
-## 🔗 Connect & Follow
-### Personal & Professional
-| Platform | Handle / Link |
-|----------|--------------|
-| 🌐 **Website** | [tisankan.dev](https://tisankan.dev) |
-| 💼 **LinkedIn** | [linkedin.com/in/tisankan](https://www.linkedin.com/in/tisankan) |
-| 🐙 **GitHub (Organization)** | [github.com/Tisankan-dev](https://github.com/Tisankan-dev) |
-| 🐙 **GitHub (Primary account)** | [github.com/rascal-sl](https://github.com/rascal-sl) |
-| 🐙 **GitHub (Personal)** | [github.com/Tisankan](https://github.com/Tisankan) |
-| 🐦 **X (Twitter)** | [@JTisankan](https://x.com/JTisankan) |
-| 📘 **Facebook** | [Jthisankan](https://www.facebook.com/Jthisankan) |
-| 📸 **Instagram** | [@tisankan_rascal](https://www.instagram.com/tisankan_rascal) |
-| 🆔 **ORCID** | [0009-0009-4600-7236](https://orcid.org/0009-0009-4600-7236) |
-### Package Registries
-| Registry | Link |
-|----------|------|
-| 📦 **npm** | [npmjs.com/~tisankan](https://www.npmjs.com/~tisankan) |
-| 🎯 **pub.dev** | [pub.dev/publishers/tisankan.dev](https://pub.dev/publishers/tisankan.dev/packages) |
-### Developer Communities
-| Platform | Link |
-|----------|------|
-| 🚀 **F6S** | [f6s.com/member/tisankan](https://www.f6s.com/member/tisankan) |
-| 🌏 **e27** | [e27.co/user/tisankan](https://e27.co/user/tisankan/) |
-| 🇱🇰 **Lanka Developers** | [lankadevelopers.lk/user/tisankan](https://lankadevelopers.lk/user/tisankan) |
-| ⭐ **Featured.com** | [featured.com/p/tisankan-jeyakumar](https://featured.com/p/tisankan-jeyakumar) |
-| 📝 **Blog** | [tisankan.dev/blog](https://tisankan.dev/blog/) |
-### Company
-| Platform | Link |
-|----------|------|
-| 🏢 **Yarl Ventures** | [yarlventures.com](https://yarlventures.com) |
-| 💼 **Yarl Ventures LinkedIn** | [linkedin.com/company/yarl-ventures](https://lk.linkedin.com/company/yarl-ventures) |
-| 🚀 **Yarl Ventures F6S** | [f6s.com/company/yarl-ventures](https://www.f6s.com/company/yarl-ventures) |
-### Contact
-| Method | Details |
-|--------|---------|
-| ✉️ **Work Email** | [hello@tisankan.dev](mailto:hello@tisankan.dev) |
-| ✉️ **Personal Email** | [info.tisankan@gmail.com](mailto:info.tisankan@gmail.com) |
-
-***
-## 📝 License
-Individual repositories have their own licenses. Please check the specific repository for licensing information. Most open-source packages are released under the **MIT License**.
-
-***
-## 🆘 Support & Questions
-- **General Questions** — Check repository discussions or open an issue
-- **Security Issues** — Please read [SECURITY.md](./SECURITY.md) for responsible disclosure
-- **Feature Requests** — Open an issue with the `enhancement` label in the relevant repository
-- **Business Inquiries** — Reach out at [hello@tisankan.dev](mailto:hello@tisankan.dev)
-
-***
-
-<div align="center">
-
-**Thank you for visiting Tisankan-dev!** 🎉
-
-Built with ❤️ from Jaffna, Sri Lanka 🇱🇰
+[![Website](https://img.shields.io/badge/tisankan.dev-0B0B0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tisankan.dev)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~tisankan)
+[![pub.dev](https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://pub.dev/publishers/tisankan.dev/packages)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tisankan)
+[![Email](https://img.shields.io/badge/hello@tisankan.dev-EA4335?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:hello@tisankan.dev)
 
 </div>
 
 ---
 
-## References
+## Packages
 
-1. [Tisankan Jeyakumar - Yarl Ventures | LinkedIn](https://www.linkedin.com/in/tisankan) - Building Scalable Tech That Powers MediMan, EDUS, Healthcare, Education &… · Experience: Yarl Ventur...
+Every package is MIT licensed, documented, and used in something real before it was published.
 
-2. [Yarl Ventures - F6S](https://www.f6s.com/company/yarl-ventures) - Yarl Ventures is a Jaffna-based business consulting and technology partner helping SMEs and growth-s...
+### npm
 
-3. [Tisankan | Full-Stack Developer & CTO (Sri Lanka)](https://tisankan.dev) - Tisankan is a full-stack developer & CTO in Sri Lanka building AI-ready web & mobile apps on secure ...
+| Package | What it does | Version | Install |
+| --- | --- | --- | --- |
+| [**vetdeps**](https://github.com/Tisankan-dev/vetdeps) | Tells you whether an npm package you are about to install is the one you think it is. Catches typosquats, AI-hallucinated names and known malware. Zero dependencies, zero telemetry | [![npm](https://img.shields.io/npm/v/vetdeps?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/vetdeps) | `npm i -D vetdeps` |
+| [**depshield**](https://github.com/Tisankan-dev/depshield) | Dependency analyzer. Finds unused packages and cuts bundle size using AST-based detection | [![npm](https://img.shields.io/npm/v/depshield?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/depshield) | `npm i -D depshield` |
+| [**async-queue-manager-tsk**](https://www.npmjs.com/package/async-queue-manager-tsk) | Async task queues with DAG dependencies and adaptive concurrency | [![npm](https://img.shields.io/npm/v/async-queue-manager-tsk?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/async-queue-manager-tsk) | `npm i async-queue-manager-tsk` |
+| [**express-auth-magic**](https://github.com/Tisankan-dev/express-auth-magic) | Express authentication middleware covering JWT, OAuth and sessions | [![npm](https://img.shields.io/npm/v/express-auth-magic?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/express-auth-magic) | `npm i express-auth-magic` |
+| [**openrouter-ai-sdks**](https://www.npmjs.com/package/openrouter-ai-sdks) | OpenRouter AI SDK for Node.js | [![npm](https://img.shields.io/npm/v/openrouter-ai-sdks?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/openrouter-ai-sdks) | `npm i openrouter-ai-sdks` |
+| [**s3-file-uploader**](https://github.com/Tisankan-dev/s3-file-uploader) | Small wrapper for uploading files to Amazon S3 | [![npm](https://img.shields.io/npm/v/s3-file-uploader?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/s3-file-uploader) | `npm i s3-file-uploader` |
+| [**social-share-links-generator**](https://github.com/Tisankan-dev/social-share-links-generator) | Share link generation for the major social platforms | [![npm](https://img.shields.io/npm/v/social-share-links-generator?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/social-share-links-generator) | `npm i social-share-links-generator` |
 
-4. [MediMan Revolutionizes Healthcare in Sri Lanka - LinkedIn](https://www.linkedin.com/posts/tisankan_healthtech-srilanka-startups-activity-7409434322149027840-eXjV) - MediMan Revolutionizes Healthcare in Sri Lanka. View profile for Tisankan Jeyakumar · Tisankan Jeyak...
+### pub.dev
 
+| Package | What it does | Version | Install |
+| --- | --- | --- | --- |
+| [**file_compression_plus**](https://github.com/Tisankan-dev/file_compression_plus) | Image and PDF compression for Flutter, with quality and dimension control across platforms | [![pub](https://img.shields.io/pub/v/file_compression_plus?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/file_compression_plus) | `flutter pub add file_compression_plus` |
+
+---
+
+## Related organizations
+
+The product work lives in its own organizations. This one is for the reusable pieces.
+
+| Organization | What it is | |
+| --- | --- | --- |
+| [**Yarl Ventures (PVT) Ltd**](https://github.com/Yarl-Ventures-PVT-Ltd) | The company. Technology partner for SMEs and growth-stage businesses | [yarlventures.com](https://yarlventures.com) |
+| [**EDUS Tutor**](https://github.com/edustutor) | Education platform. Classes, attendance, exams, fee collection | [edustutor.com](https://edustutor.com) |
+| [**MediMan**](https://github.com/mediman-ife) | Telehealth. 100+ verified doctors, 1,200+ users across Sri Lanka | [mediman.life](https://mediman.life) |
+| [**Starly.me**](https://github.com/Starly-me) | Product work in progress | |
+
+---
+
+## How we work
+
+Not a style guide. These are the positions we have actually been burned into holding.
+
+**Pick the boring option.** Atomic `findOneAndUpdate` over a read-modify-write. A modular monolith until something genuinely forces a split. Three similar lines over a clever abstraction.
+
+**Validate once, at the edge.** The schema at the boundary is the contract. Re-checking the same condition three layers down is not defence in depth, it is three places to forget.
+
+**Measure before you believe it.** A rule that looks obviously right is the one most likely to be wrong. `vetdeps` shipped with two detection rules removed because measurement proved they flagged legitimate packages, and neither would have been caught by reasoning.
+
+**Dependencies are a liability.** Every one is code you did not write running with your privileges. `vetdeps` has zero, on purpose, and CI fails the build if anyone adds one.
+
+**Fail open on anything advisory.** A tool that breaks somebody's build to tell them something optional has made itself the problem.
+
+---
+
+## Contributing
+
+Issues and pull requests are welcome on any repository here.
+
+1. Read the repository's own `CONTRIBUTING.md` first, since requirements differ
+2. Branch as `feature/...`, `fix/...` or `chore/...`
+3. Make the verification gate pass before opening the PR
+4. Explain **why** in the description, not just what
+
+For anything touching security behaviour, bring evidence. A detection rule needs measurements showing both what it catches and, more importantly, what it does not falsely flag.
+
+**Security issues** go through the repository's `SECURITY.md`, privately, not as a public issue.
+
+---
+
+## Contact
+
+| | |
+| --- | --- |
+| **Work** | [hello@tisankan.dev](mailto:hello@tisankan.dev) |
+| **Website** | [tisankan.dev](https://tisankan.dev) · [blog](https://tisankan.dev/blog/) |
+| **GitHub** | [@rascal-sl](https://github.com/rascal-sl) |
+| **LinkedIn** | [in/tisankan](https://www.linkedin.com/in/tisankan) |
+| **X** | [@JTisankan](https://x.com/JTisankan) |
+| **dev.to** | [@tisankan](https://dev.to/tisankan) |
+| **ORCID** | [0009-0009-4600-7236](https://orcid.org/0009-0009-4600-7236) |
+| **Company** | [Yarl Ventures](https://yarlventures.com) · [LinkedIn](https://lk.linkedin.com/company/yarl-ventures) |
+
+---
+
+<div align="center">
+
+Built in Jaffna, Sri Lanka.
+
+</div>
