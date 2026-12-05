@@ -24,10 +24,10 @@ Out of scope: vulnerabilities in transitive dependencies that are already
 public and already have an advisory. Report those upstream, though telling us
 is still appreciated so we can pin or replace.
 
-## For the security packages specifically
+## For the security package specifically
 
-`vetdeps` and `capdrift` make explicit promises about never executing untrusted
-package code. **A way to make either of them run code from a package they are
+`vetdeps` makes an explicit promise about never executing untrusted
+package code. **A way to make it run code from a package it is
 analysing is the most serious class of bug in these projects**, and is treated
 as critical regardless of how hard it is to reach. Say so in the subject line
 and it will jump the queue.

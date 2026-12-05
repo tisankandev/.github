@@ -3,6 +3,3 @@ contact_links:
   - name: Security vulnerability
     url: mailto:hello@tisankan.dev
     about: Report privately by email. Please do not open a public issue for a security problem.
-  - name: Question or idea
-    url: https://github.com/orgs/Tisankan-dev/discussions
-    about: For usage questions and open-ended ideas, Discussions is usually a better fit than an issue.

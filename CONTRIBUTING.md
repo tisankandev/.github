@@ -16,7 +16,7 @@ described, the file is named, and the acceptance criteria are written down.
 ## Setting up
 
 ```bash
-git clone https://github.com/Tisankan-dev/<repo>.git
+git clone https://github.com/tisankandev/<repo>.git
 cd <repo>
 npm install          # Node projects
 dart pub get         # Dart and Flutter projects
@@ -59,7 +59,7 @@ The code is written to be read by someone who joined yesterday.
 **A bug fix needs a test that fails without the fix.** That is the only proof
 the bug is actually fixed, and the only thing stopping it coming back.
 
-For the security packages (`vetdeps`, `capdrift`) there is a stricter rule: any
+For the security package (`vetdeps`) there is a stricter rule: any
 new detector needs a fixture asserting the exact output it must produce. A
 detector that silently stops working is the worst failure these tools have, and
 a labelled fixture is the only thing that catches it.
