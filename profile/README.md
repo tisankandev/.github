@@ -15,6 +15,8 @@ Everything here started as something we needed in production and kept.
 [![pub.dev](https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://pub.dev/publishers/tisankan.dev/packages)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tisankan)
 [![Email](https://img.shields.io/badge/hello@tisankan.dev-EA4335?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:hello@tisankan.dev)
+[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/tisankanj)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/tisankanj)
 
 </div>
 
@@ -141,6 +143,7 @@ For anything touching security behaviour, bring evidence. A detection rule needs
 | **Work** | [hello@tisankan.dev](mailto:hello@tisankan.dev) |
 | **Website** | [tisankan.dev](https://tisankan.dev) · [blog](https://tisankan.dev/blog/) |
 | **GitHub** | [@tisankanj](https://github.com/tisankanj) |
+| **Support** | [GitHub Sponsors](https://github.com/sponsors/tisankanj) · [Buy Me a Coffee](https://buymeacoffee.com/tisankanj) |
 | **LinkedIn** | [in/tisankan](https://www.linkedin.com/in/tisankan) |
 | **X** | [@JTisankan](https://x.com/JTisankan) |
 | **dev.to** | [@tisankan](https://dev.to/tisankan) |
